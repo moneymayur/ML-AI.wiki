@@ -16,5 +16,16 @@ _Best solution will be the with minimized cost W`_
 fw(x) = w0 + w1x + wx*x
 Still linear regression 
 
-### Overfitting
 
+Overfitting
+
+
+How to choose model order/complexity
+
+Simulate Predictions
+
+1. Remove some houses
+
+2. Fit model on remaining
+
+3. Predict heldout houses
