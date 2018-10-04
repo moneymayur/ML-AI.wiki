@@ -20,7 +20,7 @@ Still linear regression
 Overfitting
 
 
-How to choose model order/complexity
+How to choose model order/complexity -> Training/test split
 
 Simulate Predictions
 
