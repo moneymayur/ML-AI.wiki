@@ -10,7 +10,7 @@ fw(x) = wo     + w1 x   => function parameterized by  w = (w0,w1)
 ### Cost
 RSS = Residual sum of squares
 
-_Best solution will be the with minimized cost W`_
+_Best solution will be the one with minimized cost W`_
 
 
 ### Higher Order effects
