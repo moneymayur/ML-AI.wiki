@@ -25,10 +25,10 @@ How to choose model order/complexity -> Training/test split
 
 Simulate Predictions
 
-1. Remove some houses
+1. Remove some data point
 
 2. Fit model on remaining (Training Set)
 
-3. Predict heldout houses (Test Set)
+3. Predict held out data points(Test Set)
 
 
