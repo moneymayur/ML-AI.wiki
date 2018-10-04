@@ -1,4 +1,5 @@
 x- feature(co-variate/predictor/independent variable)
+
 y- observation(/response/ dependent variable)
 
 
