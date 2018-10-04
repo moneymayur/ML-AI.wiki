@@ -26,6 +26,8 @@ Simulate Predictions
 
 1. Remove some houses
 
-2. Fit model on remaining
+2. Fit model on remaining (Training Set)
 
-3. Predict heldout houses
+3. Predict heldout houses (Test Set)
+
+
