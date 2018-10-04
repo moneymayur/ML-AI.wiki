@@ -32,3 +32,6 @@ Simulate Predictions
 3. Predict held out data points(Test Set)
 
 
+_Training Error decreases with increasing model order (i.e.power of x)_
+
+_Test Error increases with increasing model order (i.e. power of x)_
