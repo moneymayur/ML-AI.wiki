@@ -1,14 +1,21 @@
-Python Basics
+# Python Basics
 
 print 'Hello World'
 
 i=4;
+
 f=4.1;
+
 b= True;
+
 s= "This is String"
+
 type(i) #int
+
 type(f) #float
+
 type(b) #boolean
+
 type(s) #string
 
 l=[3,2,1] # list
@@ -21,7 +28,7 @@ type(n) # Python's null type
 
 print "Our float value is %s. Our int value is %s." % (f,i)  # Python is pretty good with strings
 
-#Functions
+## #Functions
 def add3(x):
     y = x + 3
     return y
@@ -29,7 +36,7 @@ using lambdas
 square = lambda x: x*x
 
 
-#Loops
+## #Loops
 for e in l:
     print e
 
