@@ -35,3 +35,14 @@ Simulate Predictions
 _Training Error decreases with increasing model order (i.e.power of x)_
 
 _Test Error curve creates a parabola with increasing model order (i.e. power of x)_
+
+
+
+
+Training Data --> featureExtraction --x--> ML model --y'--------------->
+|                                                                |
+|                                           w(input to ML model) |
+|                                                                |
+|                                                                |
+|                                                                |
+--------------------------------------->Quality Metric<-----------------
