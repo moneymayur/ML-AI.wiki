@@ -34,4 +34,4 @@ Simulate Predictions
 
 _Training Error decreases with increasing model order (i.e.power of x)_
 
-_Test Error increases with increasing model order (i.e. power of x)_
+_Test Error curve creates a parabola with increasing model order (i.e. power of x)_
