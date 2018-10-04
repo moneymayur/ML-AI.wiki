@@ -10,6 +10,7 @@ b= True;
 
 s= "This is String"
 
+
 type(i) #int
 
 type(f) #float
@@ -19,12 +20,19 @@ type(b) #boolean
 type(s) #string
 
 l=[3,2,1] # list
+
+
 d = {'foo':1, 'bar':2.3, 's':'my first dictionary'}  # dictionary
+
 print d;
+
 print d['foo']
 
+
 n= None
+
 type(n) # Python's null type
+
 
 print "Our float value is %s. Our int value is %s." % (f,i)  # Python is pretty good with strings
 
