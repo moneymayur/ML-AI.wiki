@@ -15,3 +15,13 @@ Score = weighted count of words in the sentence.
 Score >0 => positive
 
 Score <0 => negative
+
+Decision Boundary
+
+line on which it is uncertian.
+
+2 weights non zero =>line
+
+3 weights non zero =>plane
+
+more than 3 weights non zero => hyperplane
