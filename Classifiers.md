@@ -25,3 +25,7 @@ line on which it is uncertian.
 3 weights non zero =>plane
 
 more than 3 weights non zero => hyperplane
+
+Classification errors and accuracy
+
+error = #of mistakes/ Total # of sentences
