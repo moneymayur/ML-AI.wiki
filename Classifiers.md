@@ -33,3 +33,5 @@ error = #of mistakes/ Total # of sentences
 accuracy = #of correct/ Total # of sentences
 
 error = 1 - accuracy
+
+We should be able to beat random guessing which =1/k where k being the weights
