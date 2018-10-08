@@ -35,3 +35,13 @@ accuracy = #of correct/ Total # of sentences
 error = 1 - accuracy
 
 We should be able to beat random guessing which =1/k where k being the weights
+
+Majority class prediction
+
+Types of mistakes
+
+confusion matrix
+
+Bias of the model -> even with infinite data test error will never go to 0
+
+More complex model ex. bigrams will have less bias.
