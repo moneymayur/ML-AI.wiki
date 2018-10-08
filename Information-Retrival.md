@@ -13,3 +13,6 @@ idf= log #docs
         _______
 
      1+# docs using word
+
+
+Nearest Neighbour Search
