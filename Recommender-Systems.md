@@ -16,3 +16,12 @@ Jaccardf Similarity : Normalizes by popularity
 
             purchased i&j/purchased i or j
 
+Drawback : Only Current page matters -> Soln Weighted Average of the purchased items
+    
+context, user feature, product feature not used
+
+Cold Start Problem -> What if new user arrives
+
+Solution 3: Matrix factorization 
+
+
