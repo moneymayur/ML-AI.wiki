@@ -1,0 +1,1 @@
+It considers extremes and results in a hyperplane which maximizes the distance between the two clusters
