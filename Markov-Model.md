@@ -1,11 +1,11 @@
  
 Transmission Probabilities
       
-          Sunny                                                    Rainy
+          Sunny                                                          Rainy
 
 
 
-Happy            Grumpy                                   Happy               Grumpy
+Happy                Grumpy                                   Happy                    Grumpy
 
 
 Emission Probabilities 
